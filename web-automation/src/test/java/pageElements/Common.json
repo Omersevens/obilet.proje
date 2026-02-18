@@ -1,0 +1,11 @@
+{
+  "elements": [
+    {
+      "elementName": "Otel Fiyatları",
+      "locator": "[class='hotel-price__amount']",
+      "locateUsing": "css"
+    }
+  ]
+}
+
+

@@ -1,0 +1,137 @@
+{
+  "parent": "Common",
+  "elements": [
+    {
+      "elementName": "Otobüs",
+      "locator": "//a[@data-event-action='Bus']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Nereden",
+      "locator": "origin-input",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "İstanbul Anadolu",
+      "locator": "//li[@data-value='350']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Nereye",
+      "locator": "destination-input",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "Ankara",
+      "locator": "//ob-select[@id='destination']//li[@data-value='356']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Ara",
+      "locator": "search-button",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "Popup Kapat",
+      "locator": "(//div[contains(@id,'close-button-')])[1]",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Listedeki İlk Sefer",
+      "locator": "[id='list'] li[id^='journey']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Erkek",
+      "locator": "//button[@class='male ']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Onayla ve Devam Et",
+      "locator": "[class='ready']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Paket Seçmeden Devam Et",
+      "locator": "[class='bf-non-selected']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Sefer Saati",
+      "locator": "[class='departure']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Sefer Ücreti",
+      "locator": "[class='amount']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Sepet Total Ücret",
+      "locator": "amount",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "Sepet Sefet Saati",
+      "locator": "//*[@id='journey']//table/tbody/tr[4]/td[1]",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Koltuk Seç",
+      "locator": "(//*[@id='list']//button[@class='open'])[1]",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Erkek için boş koltuk",
+      "locator": "[obilet\\:available='M'],[obilet\\:available='all']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Otel",
+      "locator": "//a[@data-event-action='Hotel']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Otel Arama",
+      "locator": "origin-input",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "İstanbul",
+      "locator": "//li[@data-value='250']",
+      "locateUsing": "xpath"
+    },
+    {
+      "elementName": "Yarım Pansiyon",
+      "locator": "[data-filter-text='Yarım Pansiyon']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Yarım Pansiyon Filtreli",
+      "locator": "[id='filterGroup__selected'] [data-filter-text='Yarım Pansiyon']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Sırala",
+      "locator": "filterSortingDropdown",
+      "locateUsing": "id"
+    },
+    {
+      "elementName": "Fiyat (Düşükten Yükseğe)",
+      "locator": "[data-value='price-lowest']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Modal Kapat",
+      "locator": "[data-action='close']",
+      "locateUsing": "css"
+    },
+    {
+      "elementName": "Otel Fiyatları",
+      "locator": "[class='hotel-price__amount']",
+      "locateUsing": "css"
+    }
+  ]
+}
+
+

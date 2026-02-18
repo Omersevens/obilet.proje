@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings
+        xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 http://maven.apache.org/xsd/settings-1.2.0.xsd">
+    <pluginGroups></pluginGroups>
+    <proxies>
+        <!-- proxy
+         | Specification for one proxy, to be used in connecting to the network.
+         |
+        <proxy><id>optional</id><active>true</active><protocol>http</protocol><username>proxyuser</username><password>proxypass</password><host>proxy.host.net</host><port>80</port><nonProxyHosts>local.net|some.host.com</nonProxyHosts></proxy>
+        -->
+        <!-- <proxy> -->
+        <!-- <active>true</active> -->
+        <!-- <protocol>http</protocol> -->
+        <!-- <host>http://proxy-gtm.global-bilgi.entp</host> -->
+        <!-- <port>8083</port> -->
+        <!-- </proxy> -->
+    </proxies>
+    <servers>
+        <!-- <server> -->
+            <!-- <id>gb_nexus_maven_group</id> -->
+            <!-- <username>admin</username> -->
+            <!-- <password>x1corez2</password> -->
+        <!-- </server> -->
+		<server>
+            <id>maven-central</id>
+            <username>admin</username>
+            <password>vVzRMtUpcL4.@busH68mg!</password>
+        </server>
+		<!-- <server> -->
+            <!-- <id>gb_nexus_maven_group</id> -->
+            <!-- <username>admin</username> -->
+            <!-- <password>x1corez2</password> -->
+        <!-- </server> -->
+    </servers>
+    <mirrors>
+		<!-- <mirror> -->
+		  <!-- <id>gb_nexus_maven_group</id> -->
+		  <!-- <name>gb_nexus_maven_group</name> -->
+		  <!-- <url>http://172.21.65.123:5050/repository/gb_nexus_maven_group/</url> -->
+		  <!-- <mirrorOf>*</mirrorOf>  -->
+		<!-- </mirror>  -->
+		<mirror>
+		  <id>maven-central</id>
+		  <name>maven-central</name>
+		   <url>http://10.12.103.10:8081/repository/maven-central/</url>
+		  <mirrorOf>*</mirrorOf> 
+		</mirror> 
+    </mirrors>
+    <profiles>
+        <!--        <profile>-->
+        <!--          <id>jdk-1.4</id>-->
+        <!--          <activation>-->
+        <!--            <jdk>1.4</jdk>-->
+        <!--          </activation>-->
+        <!--          <repositories>-->
+        <!--            <repository>-->
+        <!--              <id>jdk14</id>-->
+        <!--              <name>Repository for JDK 1.4 builds</name>-->
+        <!--              <url>http://www.myhost.com/maven/jdk14</url>-->
+        <!--              <layout>default</layout>-->
+        <!--              <snapshotPolicy>always</snapshotPolicy>-->
+        <!--            </repository>-->
+        <!--          </repositories>-->
+        <!--        </profile>-->
+    </profiles>
+    <activeProfiles>
+        <!--<activeProfile>alwaysActiveProfile</activeProfile>
+        <activeProfile>anotherAlwaysActiveProfile</activeProfile>
+        <activeProfile>webphone</activeProfile> -->
+    </activeProfiles>
+</settings>
